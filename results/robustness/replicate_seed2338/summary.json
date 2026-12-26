@@ -1,0 +1,149 @@
+{
+  "protocol": {
+    "config": {
+      "distance": 3,
+      "rounds": 3,
+      "noise": {
+        "after_clifford_depolarization": 0.003,
+        "before_round_data_depolarization": 0.003,
+        "before_measure_flip_probability": 0.003,
+        "after_reset_flip_probability": 0.003
+      },
+      "smoke_seed": 2332,
+      "smoke_shots": 100,
+      "pilot_seed": 2338,
+      "pilot_shots": 50000,
+      "confirmatory_seed": 2334,
+      "max_iter": 32,
+      "ms_factor": 0.75,
+      "clip": 20,
+      "quant_scale": 6,
+      "bootstrap_seed": 2335,
+      "expectation": "Plain BP without OSD may have significant nonconvergence; do not tune it away. No predefined advantage expected for either representation."
+    },
+    "config_sha256": "99dc2074e7129fba0c9e36c6faa2f0b6c942f713b12766c242da84597bb80f14",
+    "input_sha256": "9e2fce50281f88f703580616fae80b8c9cab5631ad96a139107ff145fc7b9e8c",
+    "shots": 50000,
+    "seed": 2338,
+    "detectors": 24,
+    "mechanisms": 219,
+    "observables": 1,
+    "edges": 564,
+    "reference": "ldpc minimum_sum parallel one thread",
+    "platform": "Windows (x86_64)",
+    "python": "3.11.2",
+    "packages": {
+      "stim": "1.16.0",
+      "ldpc": "2.4.1",
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pytest": "9.0.3",
+      "matplotlib": "3.10.9"
+    }
+  },
+  "summary": {
+    "fp32_clipped": {
+      "shots": 50000,
+      "converged": 47939,
+      "valid_accepted": 47939,
+      "nonconverged": 2061,
+      "invalid_syndrome": 2061,
+      "all_shot_failure": 2259,
+      "failure_rate": 0.04518,
+      "failure_wilson95": [
+        0.04339414911327115,
+        0.047035732409822104
+      ],
+      "conditional_logical_errors": 198,
+      "conditional_denominator": 47939,
+      "conditional_logical_rate": 0.004130248857923611,
+      "average_iterations": 2.01756,
+      "p99_iterations": 32.0,
+      "message_payload_bytes_per_batch": 225600000,
+      "run_wall_seconds_not_benchmark": 3.909823500085622
+    },
+    "int8": {
+      "shots": 50000,
+      "converged": 48183,
+      "valid_accepted": 48183,
+      "nonconverged": 1817,
+      "invalid_syndrome": 1817,
+      "all_shot_failure": 1974,
+      "failure_rate": 0.03948,
+      "failure_wilson95": [
+        0.037808190220269586,
+        0.04122256708814892
+      ],
+      "conditional_logical_errors": 157,
+      "conditional_denominator": 48183,
+      "conditional_logical_rate": 0.003258410642757819,
+      "average_iterations": 1.87702,
+      "p99_iterations": 32.0,
+      "message_payload_bytes_per_batch": 56400000,
+      "run_wall_seconds_not_benchmark": 5.313842899980955
+    },
+    "fp32_unclipped": {
+      "shots": 50000,
+      "converged": 47939,
+      "valid_accepted": 47939,
+      "nonconverged": 2061,
+      "invalid_syndrome": 2061,
+      "all_shot_failure": 2259,
+      "failure_rate": 0.04518,
+      "failure_wilson95": [
+        0.04339414911327115,
+        0.047035732409822104
+      ],
+      "conditional_logical_errors": 198,
+      "conditional_denominator": 47939,
+      "conditional_logical_rate": 0.004130248857923611,
+      "average_iterations": 2.01756,
+      "p99_iterations": 32.0,
+      "message_payload_bytes_per_batch": 225600000,
+      "run_wall_seconds_not_benchmark": 4.028785099973902
+    },
+    "ldpc_reference": {
+      "shots": 50000,
+      "converged": 47939,
+      "valid_accepted": 47939,
+      "nonconverged": 2061,
+      "invalid_syndrome": 2061,
+      "all_shot_failure": 2259,
+      "failure_rate": 0.04518,
+      "failure_wilson95": [
+        0.04339414911327115,
+        0.047035732409822104
+      ],
+      "conditional_logical_errors": 198,
+      "conditional_denominator": 47939,
+      "conditional_logical_rate": 0.004130248857923611,
+      "average_iterations": 2.01756,
+      "p99_iterations": 32.0,
+      "message_payload_bytes_per_batch": -1,
+      "run_wall_seconds_not_benchmark": 1.8551418000133708
+    }
+  },
+  "paired": {
+    "fp32_only_failure": 331,
+    "int8_only_failure": 46,
+    "discordant": 377,
+    "int8_minus_fp32": -0.0057,
+    "paired_bootstrap95": [
+      -0.00646,
+      -0.00496
+    ],
+    "exact_mcnemar_p": 2.5407963561160795e-54,
+    "underpowered": false,
+    "bootstrap_seed": 2335,
+    "bootstrap_draws": 5000
+  },
+  "reference_agreement": {
+    "exact_corrections": 50000,
+    "convergence_agreement": 50000,
+    "iterations_agreement": 50000,
+    "raw_reference_iteration_counter_mismatches": 30041,
+    "both_valid": 47939,
+    "valid_logical_disagreements": 0,
+    "all_shot_failure_agreement": 50000
+  }
+}

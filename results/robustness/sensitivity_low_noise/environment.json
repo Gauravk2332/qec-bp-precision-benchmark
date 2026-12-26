@@ -1,0 +1,42 @@
+{
+  "config": {
+    "distance": 3,
+    "rounds": 3,
+    "noise": {
+      "after_clifford_depolarization": 0.001,
+      "before_round_data_depolarization": 0.001,
+      "before_measure_flip_probability": 0.001,
+      "after_reset_flip_probability": 0.001
+    },
+    "smoke_seed": 2332,
+    "smoke_shots": 100,
+    "pilot_seed": 2340,
+    "pilot_shots": 10000,
+    "confirmatory_seed": 2334,
+    "max_iter": 32,
+    "ms_factor": 0.75,
+    "clip": 20,
+    "quant_scale": 6,
+    "bootstrap_seed": 2335,
+    "expectation": "Plain BP without OSD may have significant nonconvergence; do not tune it away. No predefined advantage expected for either representation."
+  },
+  "config_sha256": "1640cb3ad8ae571ccd2c764e74336fd6c4c83c7042976b906daa847f5db3e34c",
+  "input_sha256": "0f008a96feede3e349956db460815c7aa0b8f266d6748dcba7c5029b2a59450c",
+  "shots": 10000,
+  "seed": 2340,
+  "detectors": 24,
+  "mechanisms": 219,
+  "observables": 1,
+  "edges": 564,
+  "reference": "ldpc minimum_sum parallel one thread",
+  "platform": "Windows (x86_64)",
+  "python": "3.11.2",
+  "packages": {
+    "stim": "1.16.0",
+    "ldpc": "2.4.1",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pytest": "9.0.3",
+    "matplotlib": "3.10.9"
+  }
+}

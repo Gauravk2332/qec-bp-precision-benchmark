@@ -1,0 +1,5 @@
+mode,shots,converged,all_shot_failure,failure_rate,conditional_logical_errors,conditional_denominator,average_iterations,p99_iterations,message_payload_bytes_per_batch
+fp32_clipped,10000,7904,2098,0.2098,2,7904,8.6499,32.0,400320000
+int8,10000,7978,2024,0.2024,2,7978,8.4408,32.0,100080000
+fp32_unclipped,10000,7904,2098,0.2098,2,7904,8.6499,32.0,400320000
+ldpc_reference,10000,7904,2098,0.2098,2,7904,8.6499,32.0,-1

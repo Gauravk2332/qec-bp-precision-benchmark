@@ -1,0 +1,210 @@
+{
+  "plan_sha256": "6b006717941ffc5c174c13d014b078ff0e8a7320c3c7cd51f72c68b413b52383",
+  "runs": [
+    {
+      "id": "replicate_seed2336",
+      "distance": 3,
+      "rounds": 3,
+      "p": 0.003,
+      "shots": 50000,
+      "seed": 2336,
+      "fp32_fail": 2138,
+      "int8_fail": 1916,
+      "fp32_rate": 0.04276,
+      "int8_rate": 0.03832,
+      "fp32_converged": 48061,
+      "int8_converged": 48248,
+      "fp32_only": 265,
+      "int8_only": 43,
+      "diff": -0.00444,
+      "ci": [
+        -0.00512,
+        -0.00378
+      ],
+      "pvalue": 3.5499939710475885e-40,
+      "reference": {
+        "exact_corrections": 50000,
+        "convergence_agreement": 50000,
+        "iterations_agreement": 50000,
+        "raw_reference_iteration_counter_mismatches": 29931,
+        "both_valid": 48061,
+        "valid_logical_disagreements": 0,
+        "all_shot_failure_agreement": 50000
+      }
+    },
+    {
+      "id": "replicate_seed2337",
+      "distance": 3,
+      "rounds": 3,
+      "p": 0.003,
+      "shots": 50000,
+      "seed": 2337,
+      "fp32_fail": 2180,
+      "int8_fail": 1906,
+      "fp32_rate": 0.0436,
+      "int8_rate": 0.03812,
+      "fp32_converged": 47990,
+      "int8_converged": 48228,
+      "fp32_only": 312,
+      "int8_only": 38,
+      "diff": -0.00548,
+      "ci": [
+        -0.006200499999999999,
+        -0.00476
+      ],
+      "pvalue": 1.1151088099737959e-54,
+      "reference": {
+        "exact_corrections": 50000,
+        "convergence_agreement": 50000,
+        "iterations_agreement": 50000,
+        "raw_reference_iteration_counter_mismatches": 29871,
+        "both_valid": 47990,
+        "valid_logical_disagreements": 0,
+        "all_shot_failure_agreement": 50000
+      }
+    },
+    {
+      "id": "replicate_seed2338",
+      "distance": 3,
+      "rounds": 3,
+      "p": 0.003,
+      "shots": 50000,
+      "seed": 2338,
+      "fp32_fail": 2259,
+      "int8_fail": 1974,
+      "fp32_rate": 0.04518,
+      "int8_rate": 0.03948,
+      "fp32_converged": 47939,
+      "int8_converged": 48183,
+      "fp32_only": 331,
+      "int8_only": 46,
+      "diff": -0.0057,
+      "ci": [
+        -0.00646,
+        -0.00496
+      ],
+      "pvalue": 2.5407963561160795e-54,
+      "reference": {
+        "exact_corrections": 50000,
+        "convergence_agreement": 50000,
+        "iterations_agreement": 50000,
+        "raw_reference_iteration_counter_mismatches": 30041,
+        "both_valid": 47939,
+        "valid_logical_disagreements": 0,
+        "all_shot_failure_agreement": 50000
+      }
+    },
+    {
+      "id": "sensitivity_low_noise",
+      "distance": 3,
+      "rounds": 3,
+      "p": 0.001,
+      "shots": 10000,
+      "seed": 2340,
+      "fp32_fail": 69,
+      "int8_fail": 71,
+      "fp32_rate": 0.0069,
+      "int8_rate": 0.0071,
+      "fp32_converged": 9936,
+      "int8_converged": 9934,
+      "fp32_only": 0,
+      "int8_only": 2,
+      "diff": 0.0002,
+      "ci": [
+        0.0,
+        0.0005
+      ],
+      "pvalue": 0.5,
+      "reference": {
+        "exact_corrections": 10000,
+        "convergence_agreement": 10000,
+        "iterations_agreement": 10000,
+        "raw_reference_iteration_counter_mismatches": 8402,
+        "both_valid": 9936,
+        "valid_logical_disagreements": 0,
+        "all_shot_failure_agreement": 10000
+      }
+    },
+    {
+      "id": "sensitivity_high_noise",
+      "distance": 3,
+      "rounds": 3,
+      "p": 0.005,
+      "shots": 10000,
+      "seed": 2341,
+      "fp32_fail": 1094,
+      "int8_fail": 1143,
+      "fp32_rate": 0.1094,
+      "int8_rate": 0.1143,
+      "fp32_converged": 9038,
+      "int8_converged": 8986,
+      "fp32_only": 6,
+      "int8_only": 55,
+      "diff": 0.0049,
+      "ci": [
+        0.0035,
+        0.0064
+      ],
+      "pvalue": 5.380614009897755e-11,
+      "reference": {
+        "exact_corrections": 10000,
+        "convergence_agreement": 10000,
+        "iterations_agreement": 10000,
+        "raw_reference_iteration_counter_mismatches": 4299,
+        "both_valid": 9038,
+        "valid_logical_disagreements": 0,
+        "all_shot_failure_agreement": 10000
+      }
+    },
+    {
+      "id": "sensitivity_distance5",
+      "distance": 5,
+      "rounds": 5,
+      "p": 0.003,
+      "shots": 10000,
+      "seed": 2342,
+      "fp32_fail": 2098,
+      "int8_fail": 2024,
+      "fp32_rate": 0.2098,
+      "int8_rate": 0.2024,
+      "fp32_converged": 7904,
+      "int8_converged": 7978,
+      "fp32_only": 133,
+      "int8_only": 59,
+      "diff": -0.0074,
+      "ci": [
+        -0.0102,
+        -0.0048
+      ],
+      "pvalue": 9.662849171339733e-08,
+      "reference": {
+        "exact_corrections": 9999,
+        "convergence_agreement": 10000,
+        "iterations_agreement": 10000,
+        "raw_reference_iteration_counter_mismatches": 747,
+        "both_valid": 7904,
+        "valid_logical_disagreements": 0,
+        "all_shot_failure_agreement": 10000
+      }
+    }
+  ],
+  "pooled_replication": {
+    "shots": 150000,
+    "fp32_fail": 6577,
+    "int8_fail": 5796,
+    "fp32_rate": 0.043846666666666666,
+    "int8_rate": 0.03864,
+    "fp32_only_failure": 908,
+    "int8_only_failure": 127,
+    "discordant": 1035,
+    "int8_minus_fp32": -0.005206666666666667,
+    "paired_bootstrap95": [
+      -0.005626666666666667,
+      -0.0047866666666666665
+    ],
+    "exact_mcnemar_p": 5.195459193384833e-146,
+    "underpowered": false,
+    "bootstrap_seed": 2343,
+    "bootstrap_draws": 5000
+  }
+}
