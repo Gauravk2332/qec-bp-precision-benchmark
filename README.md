@@ -2,6 +2,10 @@
 
 A reproducible **CPU simulation benchmark** comparing FP32 and quantized INT8 edge-message storage in normalized min-sum belief propagation (BP). Inspired by [arXiv:2610.28867](https://arxiv.org/abs/2610.28867). No claim of a new decoder, GPU speedup, full Relay-BP/OSD replication, or real quantum-hardware execution.
 
+## Start here
+
+**New to quantum error correction?** Read [the illustrated walkthrough](docs/WALKTHROUGH.md) first. It explains why the benchmark exists, how syndromes and belief propagation work, what FP32 and INT8 represent, and how to read the measured results. The quick takeaway: smaller stored messages can change convergence, so validate correctness before optimizing a decoder.
+
 ## Main results
 
 Both modes decode the same circuit-level detector samples, with the same graph, priors, clipping, min-sum scaling, iteration cap and FP32 accumulation. Only the stored edge-message representation differs.
