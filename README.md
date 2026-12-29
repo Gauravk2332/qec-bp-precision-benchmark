@@ -56,11 +56,11 @@ Repeat verify_results.py for each result folder containing summary.json; replay 
 - verify_results.py: independent recomputation of metrics from saved data.
 - replay_saved.py: reproduces correction vectors from canonical samples.
 - [REPORT.md](REPORT.md), [robustness report](results/robustness/ROBUSTNESS_REPORT.md), [FINAL_REVIEW.md](FINAL_REVIEW.md): details, caveats and technical review.
-- [ATTRIBUTION.md](ATTRIBUTION.md): actual contributions and status of personal verification.
+- [ATTRIBUTION.md](ATTRIBUTION.md): actual contributions.
 - SHA256SUMS_public.json: integrity hashes of this public copy.
 
 ## Scope and limitations
 
 Quantization stores one byte rather than four per message. This is a 4:1 stored message-array payload ratio, not a measurement of whole-process memory, throughput, or acceleration. Both modes clip to +/-20, quantization rounds ties to even at scale 6, and beliefs and accumulation use floating point. Decoder is plain normalized min-sum BP (factor .75, cap 32). All-shot failure includes nonconvergence, invalid corrections or wrong logical parity; conditional logical error is separate. No OSD or Relay post-processing was tested.
 
-The public copy removes private working notes, transient logs, machine identifiers, image textual metadata and original archive-specific hashes. Code, sample matrices, correction arrays and per-shot measurements are byte-identical to the reviewed experiment. Sanitized protocol/environment metadata retains scientific parameters, package versions and input hashes. The new manifest checks the public files. The review was conducted with AI tools; the owner's personal hands-on verification remains unrecorded. See attribution.
+The public copy removes private working notes, transient logs, machine identifiers, image textual metadata and original archive-specific hashes. Code, sample matrices, correction arrays and per-shot measurements are byte-identical to the reviewed experiment. Sanitized protocol/environment metadata retains scientific parameters, package versions and input hashes. The new manifest checks the public files. The review was conducted with AI tools. See attribution.
